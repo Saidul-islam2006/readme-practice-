@@ -94,7 +94,8 @@ const useData = async () => {
 
 #### automatic link :
 
-direck link : <a src="https://www.youtube.com" target="_blank" ></a>
+direck link : <a src="https://www.youtube.com" target="_blank" > direck link :
+</a>
 
 </br>
 
