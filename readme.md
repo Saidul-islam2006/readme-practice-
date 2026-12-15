@@ -100,7 +100,7 @@ direck link : https://www.youtube.
 
 #### Disable link
 
-`https://www.youtube.`
+`https://www.youtube.com`
 
 ### make a link markdown way
 
