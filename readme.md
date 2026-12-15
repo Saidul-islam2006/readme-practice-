@@ -94,8 +94,8 @@ const useData = async () => {
 
 #### automatic link :
 
-<a href="https://www.youtube.com" target="_blank" > make link with raw HTML :
-</a>
+<a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" >
+make link with raw HTML : </a>
 
 </br>
 
